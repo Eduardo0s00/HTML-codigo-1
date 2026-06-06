@@ -1,0 +1,33 @@
+h1 {
+    color: darkblue;
+    text-align: center;
+}
+body {
+    text-align: center;
+
+}
+button {
+    background-color: green;
+    border-color: darkgreen;
+    color: white;
+    text-align: center;
+}
+
+.cubone {
+    
+    text-align: center;
+}
+
+main {
+
+    background-color: white;
+}
+
+.mascotas {
+    color: darkblue;
+}
+
+div p {
+    color: red;
+}
+
